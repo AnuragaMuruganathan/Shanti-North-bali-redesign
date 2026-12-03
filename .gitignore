@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+qa/
+audit/
+research/
+assets-original/
+original-home.html
+*.log
+.env*
+.DS_Store
+.vercel

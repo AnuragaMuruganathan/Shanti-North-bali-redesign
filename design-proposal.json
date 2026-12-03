@@ -1,0 +1,28 @@
+{
+  "site": "shantinorthbali",
+  "industry": "hotel",
+  "style": {
+    "primary": "#42 Art Deco",
+    "supporting": ["#11 Dark Luxury"],
+    "layout": ["#62 Asymmetric Grid", "#66 One-Page Scrolling"],
+    "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["Forum", "Questrial"],
+  "palette": ["#173f35", "#d5a54f", "#f4efe4"],
+  "hero": "asymmetric split screen: wide pool photograph left and a forest-green title composition right, with gold logo and one restrained line-by-line heading reveal",
+  "sections": [
+    "split-screen pool hero",
+    "panorama-led about composition with compact heritage facts",
+    "interactive Joglo room explorer",
+    "four-column restaurant pool spa and yoga editorial grid",
+    "North Bali activity explorer with duration and rate table",
+    "asymmetric original-photo mosaic",
+    "three-up guest review composition",
+    "compact WhatsApp enquiry and contact split",
+    "single-line forest footer"
+  ],
+  "motifs": ["carved Joglo roofline proportions and architectural frames", "gold detailing from the Shanti wordmark"],
+  "components": ["HeroSplit", "RoomExplorer", "ExperienceExplorer", "ContactForm", "FooterHeight"],
+  "header": "sticky ivory header, original logo left, six anchor links and booking action right; mobile menu expands in flow",
+  "footer": "compact forest-green contact and navigation band"
+}

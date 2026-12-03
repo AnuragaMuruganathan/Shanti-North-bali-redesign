@@ -1,0 +1,55 @@
+{
+  "site": "shantinorthbali",
+  "originalUrl": "https://shantinorthbali.com/",
+  "originalDomain": "shantinorthbali.com",
+  "siteType": "single-page",
+  "industry": "hotel",
+  "autoDeploy": true,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Original Shanti raster logo; Forum and Questrial selected for site text",
+    "allowed": ["Forum", "Questrial"],
+    "maxFamilies": 2
+  },
+  "colours": {
+    "brand": ["#173f35", "#d5a54f"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.3,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#42 Art Deco",
+    "supporting": ["#11 Dark Luxury"],
+    "layout": ["#62 Asymmetric Grid", "#66 One-Page Scrolling"],
+    "interaction": ["#59 Kinetic Typography", "#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "All photography and the logo come from the original website.",
+    "Sections touch with zero inter-section margin; internal media grids use a 5px gap.",
+    "The contact form opens a prefilled WhatsApp enquiry; it does not store personal data."
+  ]
+}
